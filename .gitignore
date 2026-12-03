@@ -31,3 +31,7 @@ esp32_camera_capture/
 /practicals/week7/detection/colonies_annotation/obj_train_data/*
 !/practicals/week7/detection/colonies_annotation/obj_train_data/604.jpg
 !/practicals/week7/detection/colonies_annotation/obj_train_data/604.txt
+
+
+# Large practical archive
+practicals/week7.zip
